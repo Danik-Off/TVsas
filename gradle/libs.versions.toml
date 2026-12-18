@@ -9,7 +9,7 @@ okhttp = "4.12.0"
 coil = "2.7.0"
 tvprovider = "1.0.0"
 junit = "4.13.2"
-json = "20260814"
+json = "20261213"
 
 [libraries]
 androidx-core = { module = "androidx.core:core-ktx", version.ref = "core" }
